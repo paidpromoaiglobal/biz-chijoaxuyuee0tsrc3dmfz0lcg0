@@ -95,6 +95,34 @@ section{padding:72px 5vw}
 @media(min-width:600px){.gallery-grid{grid-template-columns:repeat(3,1fr)}}
 .gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;transition:transform .3s,opacity .3s}
 .gallery-grid img:hover{transform:scale(1.03);opacity:.9}
+/* ENQUIRY FORM */
+.enq-bg{background:linear-gradient(180deg,#eef7ee 0%,#ffffff 100%)}
+.enq-card{max-width:660px;margin:0 auto;background:#fff;border-radius:22px;box-shadow:0 20px 56px rgba(0,0,0,.1);padding:44px 32px;border:1px solid #e2e8f0}
+.enq-icon{width:68px;height:68px;border-radius:50%;background:#2E7D3214;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.9rem}
+.enq-brand{text-align:center;color:#2E7D32;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.enq-card h2{text-align:center;font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;line-height:1.12;letter-spacing:-.02em;margin-bottom:16px}
+.enq-card h2 .g1{color:#2E7D32}
+.enq-card h2 .g2{color:#0f172a}
+.enq-divider{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:20px}
+.enq-divider span{width:44px;height:2px;background:#2E7D3255}
+.enq-card>p{text-align:center;color:#64748b;font-size:.9rem;line-height:1.65;margin-bottom:26px}
+.eq2-row{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:16px}
+@media(min-width:560px){.eq2-row{grid-template-columns:1fr 1fr}}
+.eq2-field{margin-bottom:16px}
+.eq2-field label{display:block;font-size:.82rem;font-weight:600;color:#334155;margin-bottom:6px}
+.eq2-field label .req{color:#ef4444}
+.eq2-wrap{position:relative}
+.eq2-wrap input,.eq2-wrap select,.eq2-wrap textarea{width:100%;padding:12px 14px 12px 40px;border:1px solid #cbd5e1;border-radius:10px;font-family:inherit;font-size:.88rem;color:#0f172a;background:#fff}
+.eq2-wrap input:focus,.eq2-wrap select:focus,.eq2-wrap textarea:focus{outline:none;border-color:#2E7D32}
+.eq2-wrap textarea{padding-left:14px;resize:vertical;min-height:90px}
+.eq2-wrap select{appearance:none;-webkit-appearance:none;padding-right:32px;background-image:linear-gradient(45deg,transparent 50%,#64748b 50%),linear-gradient(135deg,#64748b 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.eq2-icon{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.55;font-size:.95rem;pointer-events:none}
+.eq2-icon.eq2-icon-top{top:16px;transform:none}
+.eq2-consent{display:flex;align-items:flex-start;gap:10px;margin:6px 0 22px;font-size:.85rem;color:#334155}
+.eq2-consent input{margin-top:3px;flex-shrink:0}
+.eq2-submit{width:100%;background:#2E7D32;color:#fff;border:none;padding:16px;border-radius:12px;font-weight:700;font-size:.92rem;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:opacity .2s;display:flex;align-items:center;justify-content:center;gap:10px}
+.eq2-submit:hover{opacity:.9}
+.eq2-note{text-align:center;color:#94a3b8;font-size:.78rem;margin-top:16px;line-height:1.6}
 /* REVIEWS */
 .rv-bg{background:#0f172a}
 .rv-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:40px}
@@ -189,7 +217,76 @@ footer{background:#020617;color:#334155;padding:28px 5vw;text-align:center;font-
   </div>
 </div>
 
-<section><div class="container"><div class="sec-center" data-r><p class="sec-eyebrow">Gallery</p><h2 class="sec-h2">A Look Inside</h2></div><div class="gallery-grid"><img src="./img/photo-0.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-1.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-2.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497366754035-f200968a7efa?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-3.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-4.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600&q=85&fit=crop&auto=format'"></div></div></section>
+<section><div class="container"><div class="sec-center" data-r><p class="sec-eyebrow">Gallery</p><h2 class="sec-h2">A Look Inside</h2></div><div class="gallery-grid"><img src="./1.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy"><img src="./2.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy"><img src="./img/photo-1.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-2.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1497366754035-f200968a7efa?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-3.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=85&fit=crop&auto=format'"><img src="./img/photo-4.jpg" alt="OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD." loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1600&q=85&fit=crop&auto=format'"></div></div></section>
+
+<section id="enquiry" class="enq-bg">
+  <div class="container">
+    <div class="enq-card" data-r>
+      <div class="enq-icon">🌱</div>
+      <p class="enq-brand">OMDATT AGROTECH SERVICES AND COUNSELTING PVT. LTD.</p>
+      <h2><span class="g1">Get In Touch</span><br><span class="g2">With Us</span></h2>
+      <div class="enq-divider"><span></span>🌿<span></span></div>
+      <p>Have a question or need expert agricultural consulting support?<br>Share your requirements with us, and our team will get back to you shortly.</p>
+      <form id="enquiry-form-2">
+        <div class="eq2-row">
+          <div class="eq2-field">
+            <label>Full Name <span class="req">*</span></label>
+            <div class="eq2-wrap"><span class="eq2-icon">👤</span><input type="text" id="eq2-name" placeholder="Enter your full name" required></div>
+          </div>
+          <div class="eq2-field">
+            <label>Mobile Number <span class="req">*</span></label>
+            <div class="eq2-wrap"><span class="eq2-icon">📞</span><input type="tel" id="eq2-phone" placeholder="Enter your mobile number" required></div>
+          </div>
+        </div>
+        <div class="eq2-row">
+          <div class="eq2-field">
+            <label>Email Address</label>
+            <div class="eq2-wrap"><span class="eq2-icon">✉️</span><input type="email" id="eq2-email" placeholder="Enter your email address"></div>
+          </div>
+          <div class="eq2-field">
+            <label>Company / Organization</label>
+            <div class="eq2-wrap"><span class="eq2-icon">🏢</span><input type="text" id="eq2-company" placeholder="Enter company or organization name"></div>
+          </div>
+        </div>
+        <div class="eq2-field">
+          <label>Service Required <span class="req">*</span></label>
+          <div class="eq2-wrap">
+            <span class="eq2-icon">🌾</span>
+            <select id="eq2-service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Agricultural Technology Consulting</option>
+              <option>Farm Management Counseling</option>
+              <option>Soil & Crop Advisory</option>
+              <option>Government Scheme Assistance</option>
+              <option>Agri-Business Planning</option>
+              <option>Training & Capacity Building</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+        </div>
+        <div class="eq2-field">
+          <label>Preferred Contact Method <span class="req">*</span></label>
+          <div class="eq2-wrap">
+            <span class="eq2-icon">📱</span>
+            <select id="eq2-contact-method" required>
+              <option value="" disabled selected>Phone / WhatsApp / Email</option>
+              <option>Phone</option>
+              <option>WhatsApp</option>
+              <option>Email</option>
+            </select>
+          </div>
+        </div>
+        <div class="eq2-field">
+          <label>Message / Requirement</label>
+          <div class="eq2-wrap"><span class="eq2-icon eq2-icon-top">💬</span><textarea id="eq2-message" placeholder="Tell us about your requirement..."></textarea></div>
+        </div>
+        <label class="eq2-consent"><input type="checkbox" id="eq2-consent" required> I agree to be contacted regarding my enquiry.</label>
+        <button type="submit" class="eq2-submit">➤ Submit Enquiry</button>
+      </form>
+      <p class="eq2-note">🛡️ Your information is secure and confidential.<br>We will only use it to assist with your enquiry.</p>
+    </div>
+  </div>
+</section>
 
 <section class="rv-bg">
   <div class="container">
@@ -251,6 +348,28 @@ footer{background:#020617;color:#334155;padding:28px 5vw;text-align:center;font-
   var nav=document.querySelector('nav');
   if(!nav)return;
   window.addEventListener('scroll',function(){nav.classList.toggle('nav-s',window.scrollY>50);},{passive:true});
+})();
+// Enquiry form -> WhatsApp
+(function(){
+  var form=document.getElementById('enquiry-form-2');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('eq2-name').value.trim();
+    var phone=document.getElementById('eq2-phone').value.trim();
+    var email=document.getElementById('eq2-email').value.trim();
+    var company=document.getElementById('eq2-company').value.trim();
+    var service=document.getElementById('eq2-service').value;
+    var contactMethod=document.getElementById('eq2-contact-method').value;
+    var message=document.getElementById('eq2-message').value.trim();
+    var lines=['Hello OMDATT Agrotech! I would like to enquire about your services.','','Name: '+name,'Mobile: '+phone];
+    if(email)lines.push('Email: '+email);
+    if(company)lines.push('Company/Organization: '+company);
+    lines.push('Service Required: '+service);
+    lines.push('Preferred Contact Method: '+contactMethod);
+    if(message)lines.push('Requirement: '+message);
+    window.open('https://wa.me/919552303292?text='+encodeURIComponent(lines.join('\n')),'_blank');
+  });
 })();
 // Parallax
 if(window.innerWidth>768){
